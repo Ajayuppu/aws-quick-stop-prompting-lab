@@ -1,0 +1,7 @@
+screenshots/raw/
+*.docx
+.env
+__pycache__/
+*.pyc
+.DS_Store
+diagrams/architecture.html

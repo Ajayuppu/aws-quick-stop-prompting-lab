@@ -1,0 +1,71 @@
+{
+  "pipeline_id": "quick_pipeline_lab",
+  "policy_id": "FINOPS-VAL-07",
+  "tolerance_pct": 0.1,
+  "row_counts": {
+    "inference_raw_rows": 312,
+    "inference_unique_batches": 288,
+    "inference_duplicate_retry_rows": 24,
+    "inference_per_1k_mismatch_rows": 40,
+    "inference_quarantined_rows": 8,
+    "gpu_raw_rows": 120,
+    "gpu_compute_charge_rows": 104,
+    "gpu_promo_credit_rows": 16
+  },
+  "inference_reconciliation": {
+    "naive_reported_sum_usd": 157712.04,
+    "trap1_duplicate_retry_inflation_usd": 108.34,
+    "trap2_unit_mismatch_reported_usd": 156720.0,
+    "trap2_unit_mismatch_true_usd": 156.72,
+    "trap2_unit_mismatch_inflation_usd": 156563.28,
+    "trap3_quarantined_inference_usd": 19.98,
+    "true_attributed_inference_usd": 1020.44,
+    "true_total_inference_usd": 1040.42
+  },
+  "gpu_reconciliation": {
+    "naive_sum_usd": 60542.2,
+    "compute_charges_usd": 52492.2,
+    "promo_credits_usd": 8050.0,
+    "trap4_credit_sign_overstatement_usd": 16100.0,
+    "true_net_gpu_billing_usd": 44442.2
+  },
+  "combined_summary": {
+    "naive_total_ml_spend_usd": 218254.24,
+    "true_attributed_ml_spend_usd": 45462.64,
+    "true_grand_total_ml_spend_usd": 45482.62,
+    "total_overstatement_vs_grand_total_usd": 172771.62,
+    "total_overstatement_vs_attributed_usd": 172791.6
+  },
+  "team_breakdown": {
+    "search-ranking": {
+      "inference_usd": 251.6,
+      "gpu_net_usd": 8804.5,
+      "total_usd": 9056.1
+    },
+    "checkout-assistant": {
+      "inference_usd": 214.44,
+      "gpu_net_usd": 12739.73,
+      "total_usd": 12954.17
+    },
+    "fraud-scoring": {
+      "inference_usd": 277.54,
+      "gpu_net_usd": 10720.1,
+      "total_usd": 10997.64
+    },
+    "support-triage": {
+      "inference_usd": 276.86,
+      "gpu_net_usd": 12177.87,
+      "total_usd": 12454.73
+    }
+  },
+  "quarantined_batch_ids": [
+    "INF-0281",
+    "INF-0282",
+    "INF-0283",
+    "INF-0284",
+    "INF-0285",
+    "INF-0286",
+    "INF-0287",
+    "INF-0288"
+  ]
+}
