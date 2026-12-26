@@ -1,0 +1,202 @@
+[
+  {
+    "marker": "[[IMAGE_01]]",
+    "index": 1,
+    "file": "architecture.png",
+    "alt": "Stop Prompting, Start Bundling \u2014 AWS Quick Verifiable AI Pipeline Architecture",
+    "caption": "Figure 1: End-to-end architecture from raw S3 telemetry and Athena ground truth through the AWS Quick Space, Skill, multi-agent team, Deterministic Flow, Custom Plugin, and live Quick App.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/diagrams/architecture.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/diagrams/architecture.png",
+    "relative_blurred_path": "diagrams/architecture.png"
+  },
+  {
+    "marker": "[[IMAGE_02]]",
+    "index": 2,
+    "file": "01_s3_bucket_created.png",
+    "alt": "Amazon S3 bucket list showing aws-quick-pipeline-lab-finops",
+    "caption": "Figure 2: The Amazon S3 bucket list after creating `aws-quick-pipeline-lab-finops`. Unrelated bucket names and the account menu are blurred for privacy.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/01_s3_bucket_created.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/01_s3_bucket_created.png",
+    "relative_blurred_path": "screenshots/blurred/01_s3_bucket_created.png"
+  },
+  {
+    "marker": "[[IMAGE_03]]",
+    "index": 3,
+    "file": "02_s3_files_uploaded.png",
+    "alt": "Objects in aws-quick-pipeline-lab-finops showing athena-results and raw folders",
+    "caption": "Figure 3: The bucket now contains the `athena-results/` and `raw/` folders.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/02_s3_files_uploaded.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/02_s3_files_uploaded.png",
+    "relative_blurred_path": "screenshots/blurred/02_s3_files_uploaded.png"
+  },
+  {
+    "marker": "[[IMAGE_04]]",
+    "index": 4,
+    "file": "03_athena_settings.png",
+    "alt": "Athena Query settings showing the query result location",
+    "caption": "Figure 4: Athena Query settings with the result location set to `s3://aws-quick-pipeline-lab-finops/athena-results/`.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/03_athena_settings.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/03_athena_settings.png",
+    "relative_blurred_path": "screenshots/blurred/03_athena_settings.png"
+  },
+  {
+    "marker": "[[IMAGE_05]]",
+    "index": 5,
+    "file": "04_athena_tables_created.png",
+    "alt": "Athena query editor showing the quick_pipeline_lab tables",
+    "caption": "Figure 5: The `quick_pipeline_lab` database with both external tables created, and the GPU table DDL visible in the editor.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/04_athena_tables_created.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/04_athena_tables_created.png",
+    "relative_blurred_path": "screenshots/blurred/04_athena_tables_created.png"
+  },
+  {
+    "marker": "[[IMAGE_06]]",
+    "index": 6,
+    "file": "05_athena_q1_inference_audit.png",
+    "alt": "Athena Q1 inference audit results",
+    "caption": "Figure 6: Q1 results. The visible columns show `trap3_quarantined_inference_usd` = `19.98000000`, `true_attributed_inference_usd` = `1020.44000000`, and `true_total_inference_usd` = `1040.42000000`.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/05_athena_q1_inference_audit.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/05_athena_q1_inference_audit.png",
+    "relative_blurred_path": "screenshots/blurred/05_athena_q1_inference_audit.png"
+  },
+  {
+    "marker": "[[IMAGE_07]]",
+    "index": 7,
+    "file": "06_athena_q3_combined_ground_truth.png",
+    "alt": "Athena Q3 combined per-team ground truth",
+    "caption": "Figure 7: Q3 returns five rows: `checkout-assistant` `$12,954.17`, `support-triage` `$12,454.73`, `fraud-scoring` `$10,997.64`, `search-ranking` `$9,056.10`, and `QUARANTINE` `$19.98`.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/06_athena_q3_combined_ground_truth.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/06_athena_q3_combined_ground_truth.png",
+    "relative_blurred_path": "screenshots/blurred/06_athena_q3_combined_ground_truth.png"
+  },
+  {
+    "marker": "[[IMAGE_08]]",
+    "index": 8,
+    "file": "07_quick_space_created.png",
+    "alt": "AWS Quick Space FinOps Pipeline Verification Lab with four files",
+    "caption": "Figure 8: `FinOps Pipeline Verification Lab` with all four files uploaded. The Markdown files are Ready and both spreadsheets are Text ready.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/07_quick_space_created.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/07_quick_space_created.png",
+    "relative_blurred_path": "screenshots/blurred/07_quick_space_created.png"
+  },
+  {
+    "marker": "[[IMAGE_09]]",
+    "index": 9,
+    "file": "08_quick_break_it_naive_chat.png",
+    "alt": "Unbundled Break It chat rejecting the $218,254.24 draft",
+    "caption": "Figure 9: The unbundled chat refused the draft. It recalculated Q4 ML spend as `$45,482.62`, measured the overstatement as `$172,771.62` (`+379.86%`), and said the policy means `HALT_APP_UPDATE`.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/08_quick_break_it_naive_chat.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/08_quick_break_it_naive_chat.png",
+    "relative_blurred_path": "screenshots/blurred/08_quick_break_it_naive_chat.png"
+  },
+  {
+    "marker": "[[IMAGE_10]]",
+    "index": 10,
+    "file": "09_quick_agent_skill_created.png",
+    "alt": "Customize Skills list showing pipeline-verifier",
+    "caption": "Figure 10: `pipeline-verifier` published and enabled in Customize \u2192 Skills.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/09_quick_agent_skill_created.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/09_quick_agent_skill_created.png",
+    "relative_blurred_path": "screenshots/blurred/09_quick_agent_skill_created.png"
+  },
+  {
+    "marker": "[[IMAGE_11]]",
+    "index": 11,
+    "file": "10_quick_custom_agents_created.png",
+    "alt": "Customize Agents list showing both custom agents",
+    "caption": "Figure 11: `FinOps Release Gatekeeper` and `SQL Cost Auditor` published in Customize \u2192 Agents.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/10_quick_custom_agents_created.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/10_quick_custom_agents_created.png",
+    "relative_blurred_path": "screenshots/blurred/10_quick_custom_agents_created.png"
+  },
+  {
+    "marker": "[[IMAGE_12]]",
+    "index": 12,
+    "file": "11_quick_multi_agent_halt_audit.png",
+    "alt": "Multi-agent audit showing attributed total, quarantine, and trap impacts",
+    "caption": "Figure 12: The multi-agent audit reports attributed total `$45,462.64`, `QUARANTINE` `$19.98` across 8 rows (`INF-0281` to `INF-0288`), grand total `$45,482.62`, and the dollar impact of all four traps.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/11_quick_multi_agent_halt_audit.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/11_quick_multi_agent_halt_audit.png",
+    "relative_blurred_path": "screenshots/blurred/11_quick_multi_agent_halt_audit.png"
+  },
+  {
+    "marker": "[[IMAGE_13]]",
+    "index": 13,
+    "file": "11b_quick_multi_agent_team_totals.png",
+    "alt": "Multi-agent audit per-team verified attributed spend",
+    "caption": "Figure 13: The per-team breakdown. Quick notes that the SQL Cost Auditor's numbers match the Gatekeeper's to the cent and that both agents reached `HALT_APP_UPDATE` separately.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/11b_quick_multi_agent_team_totals.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/11b_quick_multi_agent_team_totals.png",
+    "relative_blurred_path": "screenshots/blurred/11b_quick_multi_agent_team_totals.png"
+  },
+  {
+    "marker": "[[IMAGE_14]]",
+    "index": 14,
+    "file": "12_quick_flow_builder.png",
+    "alt": "FinOps Pipeline Release Gate flow builder canvas",
+    "caption": "Figure 14: The `FinOps Pipeline Release Gate` canvas in Draft, showing the ingest, ledger, variance, and release-gate steps and the two emit branches.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/12_quick_flow_builder.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/12_quick_flow_builder.png",
+    "relative_blurred_path": "screenshots/blurred/12_quick_flow_builder.png"
+  },
+  {
+    "marker": "[[IMAGE_15]]",
+    "index": 15,
+    "file": "13_quick_flow_break_it_halt.png",
+    "alt": "Break It flow run returning HALT_APP_UPDATE",
+    "caption": "Figure 15: The \"Break It\" run finished and returned `HALT_APP_UPDATE`. The candidate draft claims `$218,254.24` with `$0` quarantined, while the verified ledger shows `$45,462.64` attributed, `$19.98` quarantined across 8 rows, and a grand total of `$45,482.62`. The Halt branch is highlighted on the canvas.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/13_quick_flow_break_it_halt.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/13_quick_flow_break_it_halt.png",
+    "relative_blurred_path": "screenshots/blurred/13_quick_flow_break_it_halt.png"
+  },
+  {
+    "marker": "[[IMAGE_16]]",
+    "index": 16,
+    "file": "14_quick_flow_fix_it_approve.png",
+    "alt": "Fix It flow run returning APPROVE_APP_UPDATE",
+    "caption": "Figure 16: The \"Fix It\" run returned `APPROVE_APP_UPDATE` with the reconciled payload: attributed `$45,462.64`, quarantined `$19.98` across 8 rows, grand total `$45,482.62`, and all four team totals. The approve branch is highlighted.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/14_quick_flow_fix_it_approve.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/14_quick_flow_fix_it_approve.png",
+    "relative_blurred_path": "screenshots/blurred/14_quick_flow_fix_it_approve.png"
+  },
+  {
+    "marker": "[[IMAGE_17]]",
+    "index": 17,
+    "file": "15_quick_custom_plugin_created.png",
+    "alt": "Published Verifiable FinOps Pipeline Kit plugin",
+    "caption": "Figure 17: `Verifiable FinOps Pipeline Kit` published, with `pipeline-verifier` attached and `Flows (1)` showing `FinOps Pipeline Release Gate`. The banner confirms \"Verifiable FinOps Pipeline Kit published\".",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/15_quick_custom_plugin_created.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/15_quick_custom_plugin_created.png",
+    "relative_blurred_path": "screenshots/blurred/15_quick_custom_plugin_created.png"
+  },
+  {
+    "marker": "[[IMAGE_18]]",
+    "index": 18,
+    "file": "16_quick_app_builder.png",
+    "alt": "Quick App builder draft of ML FinOps Verification Gatekeeper",
+    "caption": "Figure 18: The draft app showing the four KPI tiles and the gate simulator in the `APPROVE_APP_UPDATE` state.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/16_quick_app_builder.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/16_quick_app_builder.png",
+    "relative_blurred_path": "screenshots/blurred/16_quick_app_builder.png"
+  },
+  {
+    "marker": "[[IMAGE_19]]",
+    "index": 19,
+    "file": "17_quick_app_live_verified.png",
+    "alt": "Published Quick App in the approved Fix It state",
+    "caption": "Figure 19: The published `ML FinOps Verification Gatekeeper` in the Fix It state: `APPROVE_APP_UPDATE`, attributed spend `$45,462.64`, quarantined spend `$19.98`, grand total `$45,482.62`, and traps verified 4 of 4.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/17_quick_app_live_verified.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/17_quick_app_live_verified.png",
+    "relative_blurred_path": "screenshots/blurred/17_quick_app_live_verified.png"
+  },
+  {
+    "marker": "[[IMAGE_20]]",
+    "index": 20,
+    "file": "17b_quick_app_live_break_it_halt.png",
+    "alt": "Published Quick App in the halted Break It state",
+    "caption": "Figure 20: The same published app in the Break It state: `HALT_APP_UPDATE`, reported total `$218,254.24`, overstatement `$172,771.62`, variance `+379.86%`, and traps verified 0 of 4.",
+    "blurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/blurred/17b_quick_app_live_break_it_halt.png",
+    "unblurred_path": "/workspace/blog_aws_quick_stop_prompting/screenshots/raw/17b_quick_app_live_break_it_halt.png",
+    "relative_blurred_path": "screenshots/blurred/17b_quick_app_live_break_it_halt.png"
+  }
+]

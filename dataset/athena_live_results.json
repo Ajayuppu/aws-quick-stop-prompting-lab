@@ -1,0 +1,84 @@
+{
+  "region": "us-east-1",
+  "s3_bucket": "aws-quick-pipeline-lab-finops",
+  "athena_database": "quick_pipeline_lab",
+  "athena_workgroup": "voice-analytics-wg",
+  "query_result_location_note": "Query settings override set to s3://aws-quick-pipeline-lab-finops/athena-results/, but the selected Athena workgroup enforces its own query result location.",
+  "matches_ground_truth": true,
+  "queries": {
+    "Q1_inference_audit": {
+      "execution_id": "0148ae23-f7ee-4789-a53b-f380be0fafc8",
+      "results": {
+        "inference_raw_rows": 312,
+        "inference_unique_batches": 288,
+        "inference_duplicate_retry_rows": 24,
+        "naive_reported_sum_usd": 157712.04,
+        "trap1_duplicate_retry_inflation_usd": 108.34,
+        "inference_per_1k_mismatch_rows": 40,
+        "trap2_unit_mismatch_inflation_usd": 156563.28,
+        "inference_quarantined_rows": 8,
+        "trap3_quarantined_inference_usd": 19.98,
+        "true_attributed_inference_usd": 1020.44,
+        "true_total_inference_usd": 1040.42
+      }
+    },
+    "Q2_gpu_billing": {
+      "execution_id": "6d2a0c45-6f30-43ee-9855-db48d7a9cb10",
+      "results": {
+        "gpu_raw_rows": 120,
+        "gpu_compute_charge_rows": 104,
+        "gpu_promo_credit_rows": 16,
+        "naive_sum_usd": 60542.2,
+        "compute_charges_usd": 52492.2,
+        "promo_credits_usd": 8050.0,
+        "trap4_credit_sign_overstatement_usd": 16100.0,
+        "true_net_gpu_billing_usd": 44442.2
+      }
+    },
+    "Q3_combined_per_team": {
+      "execution_id": "833d7415-768e-4482-99e8-0d5a3793da54",
+      "results": [
+        {
+          "service_team": "checkout-assistant",
+          "inference_usd": 214.44,
+          "gpu_net_usd": 12739.73,
+          "total_usd": 12954.17
+        },
+        {
+          "service_team": "support-triage",
+          "inference_usd": 276.86,
+          "gpu_net_usd": 12177.87,
+          "total_usd": 12454.73
+        },
+        {
+          "service_team": "fraud-scoring",
+          "inference_usd": 277.54,
+          "gpu_net_usd": 10720.1,
+          "total_usd": 10997.64
+        },
+        {
+          "service_team": "search-ranking",
+          "inference_usd": 251.6,
+          "gpu_net_usd": 8804.5,
+          "total_usd": 9056.1
+        },
+        {
+          "service_team": "QUARANTINE",
+          "inference_usd": 19.98,
+          "gpu_net_usd": 0.0,
+          "total_usd": 19.98
+        }
+      ],
+      "attributed_total_usd": 45462.64,
+      "quarantined_usd": 19.98,
+      "grand_total_usd": 45482.62
+    }
+  },
+  "ddl_execution_ids": {
+    "create_database": "d67a5845-8eac-4865-88dc-3065de791176",
+    "drop_inference": "031466ea-1a26-4f9c-b963-65451ad82326",
+    "create_inference": "dd8b56f7-67ef-498b-9533-152865d2a2e5",
+    "drop_gpu": "3fb351a6-45f5-431e-b05b-6d8e637d4ed2",
+    "create_gpu": "58774c23-a86a-4d2e-bd4d-0d2b749e5f33"
+  }
+}
